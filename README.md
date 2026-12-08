@@ -33,7 +33,7 @@ This project provides a simple and user-friendly interface where users can regis
 1. Clone the repository:
 
    ```bash
-   git clone YOUR_GITHUB_REPOSITORY_URL
+   git clone https://github.com/pallavigalipelli1205-droid/Hangaman-Word-Guessing-Game-.git
    ```
 
 2. Open the project folder:
