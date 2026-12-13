@@ -66,6 +66,7 @@ This project was developed as part of an internship project to improve Python pr
 
 ## 👩‍💻 Author
 Pallavi Galipelli
+
 Internship: CodeAlpha — Python Programming
 
 ---
