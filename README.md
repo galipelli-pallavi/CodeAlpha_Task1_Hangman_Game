@@ -1,9 +1,14 @@
 # 🎮 Hangman Word Guessing Game
 
-## 📌 Project Description
+**CodeAlpha Python Programming Internship-Task 1 Hangman Game**
 The Hangman Word Guessing Game is a Python-based interactive game developed using Streamlit. The main objective of the game is to guess the hidden word one letter at a time before running out of attempts.
 
 This project provides a simple and user-friendly interface where users can register, log in, and enjoy playing the Hangman game.
+
+## Project Objectives
+- Develop an interactive word guessing game.
+- Improve logical thinking and problem-solving skills.
+- Generate random words from a predefined list.
 
 ## 🚀 Features
 - User Registration
@@ -67,7 +72,7 @@ This project was developed as part of an internship project to improve Python pr
 ## 👩‍💻 Author
 Pallavi Galipelli
 
-**Internship: **CodeAlpha — Python Programming
+**Internship:**CodeAlpha — Python Programming
 
 ---
 **Thank you for visiting my project!**
