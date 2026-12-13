@@ -73,7 +73,7 @@ This project was developed as part of an internship project to improve Python pr
 ## 👩‍💻 Author
 Pallavi Galipelli
 
-**Internship:**CodeAlpha — Python Programming
+**Internship**:CodeAlpha — Python Programming
 
 ---
 **Thank you for visiting my project!**
