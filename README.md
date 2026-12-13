@@ -70,6 +70,12 @@ This project provides a simple and user-friendly interface where users can regis
 ## 🎓 Project Purpose
 This project was developed as part of an internship project to improve Python programming, database management, authentication, and application development skills.
 
+**Live Demo**
+
+**streamlit url**:
+
+https://codealpha-hangman-game.streamlit.app
+
 ## 👩‍💻 Author
 **Pallavi Galipelli**
 
