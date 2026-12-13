@@ -71,7 +71,7 @@ This project provides a simple and user-friendly interface where users can regis
 This project was developed as part of an internship project to improve Python programming, database management, authentication, and application development skills.
 
 ## 👩‍💻 Author
-Pallavi Galipelli
+**Pallavi Galipelli**
 
 **Internship**:CodeAlpha — Python Programming
 
